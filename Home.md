@@ -1,0 +1,1 @@
+Welkom op de wiki van project datavisualisatie. In dit project kwamen visuele en tech studenten weer samen om samen 1 geheel te maken. Hier ziet vind u mijn proces en bevindingen van dit project. 

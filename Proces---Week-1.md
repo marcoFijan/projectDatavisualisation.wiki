@@ -40,7 +40,7 @@ Vervolgens zou Tugce deze concepten overnemen en in een Adobe XD presentatie zet
 Voordat ik een interactief ontwerp kon maken moest ik eerst al mijn schermen op orde hebben. Ik illustreerde eerst al mijn schermen die ik nodig had. Maar, wanneer ik deze schermen interactief wilde maken, bedacht ik me dat Iphones nog steeds geen terugknop hebben en dat de apps nog steeds een handmatige terugknop nodig hebben. Deze moest ik daarom nog even toevoegen. Uiteindelijk had ik mijn hoofdschermen klaar
 [![image.png](https://i.postimg.cc/SjbFrHF8/image.png)](https://postimg.cc/gLsTcS0k)
 [![image.png](https://i.postimg.cc/SNbxVvGD/image.png)](https://postimg.cc/Z0jm5j2d)
-[![image.png](https://i.postimg.cc/htygFy9F/image.png)](https://postimg.cc/v4VCfvqX)
+[![image.png](https://i.postimg.cc/JhpxmFxL/image.png)](https://postimg.cc/hJ7T1pNy)
 
 ### Interactief prototype
 Hierna kon ik de illustraties exporteren en gebruiken als schermen in Adobe XD. 

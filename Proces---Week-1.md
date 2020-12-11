@@ -48,5 +48,17 @@ Hierna kon ik de illustraties exporteren en gebruiken als schermen in Adobe XD.
 Deze is [hier te bekijken](https://xd.adobe.com/view/9149bdb1-6970-4878-6952-823fa4fa0b31-e778/?fullscreen)
 
 ## Woensdag
-### Werken met de json
+### Werken aan nieuw concept
+Na de opdrachtbeschrijving nog eens goed door te lezen, kwam ik erachter dat de fietsers de mogelijkheid moeten hebben om een goed doel te kiezen. Of op z'n minst een voorkeur kunnen geven. Mijn concept, die opzichzelf al een goed doel is, kan dus niet echt gebruikt worden als eindconcept. Ik ben daarom aan de slag gegaan om mijn concept aan te passen zodat deze wel past bij de opdrachtomschrijving. 
 
+
+## Debriefing
+### De opdrachtgever
+De opdrachtgever voor dit project is Ring Ring. Ring Ring wil fietsers een grotere rol laten spelen in Nederland. Volgens Ring Ring zijn fietsers de toekomst. Fietsen zijn goed voor de conditie, natuur, maatschappij en onze 'spirit'. Ring Ring probeert aan de hand van een app mensen te motiveren om te gaan fietsen. Daarnaast proberen ze ondernemers, steden en verzekeraars erbij te betrekken om fieters echt meer aan bod te laten komen in Nederland.
+
+### De opdracht
+De app die Ring Ring momenteel heeft is orgineel, maar trekt nog niet genoeg mensen. Aan ons, designers, is het de taak om een nieuwe tool te ontwerpen en uit te werken voor de beleidsmakers om de fietsomstandigheden te verbeteren. We moeten ons focussen om de fietsreis veiliger, toegankelijker en prettiger te maken. Daarnaast moeten we de fietsers uiteraard motiveren om te gaan fietsen.
+
+Als basis voor ons concept gebruiken we de bestaande datasets (in JSON) van Amsterdam. 
+
+Daarnaast wilt Ring Ring ook werken met verschillende goede doelen. Ze willen de fietsers een voorkeur laten geven waar er geld naar toe verstuurd wordt. De beleidsmakers maken uiteindelijk wel de keuze waar het opgehaalde geld uiteindelijk naar toe gaat.  

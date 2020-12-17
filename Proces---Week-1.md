@@ -49,8 +49,16 @@ Deze is [hier te bekijken](https://xd.adobe.com/view/9149bdb1-6970-4878-6952-823
 
 ## Woensdag
 ### Werken aan nieuw concept
-Na de opdrachtbeschrijving nog eens goed door te lezen, kwam ik erachter dat de fietsers de mogelijkheid moeten hebben om een goed doel te kiezen. Of op z'n minst een voorkeur kunnen geven. Mijn concept, die opzichzelf al een goed doel is, kan dus niet echt gebruikt worden als eindconcept. Ik ben daarom aan de slag gegaan om mijn concept aan te passen zodat deze wel past bij de opdrachtomschrijving. 
+Na de opdrachtbeschrijving nog eens goed door te lezen, kwam ik erachter dat de fietsers de mogelijkheid moeten hebben om een goed doel te kiezen. Of op z'n minst een voorkeur kunnen geven. Mijn concept, die opzichzelf al een goed doel is, kan dus niet echt gebruikt worden als eindconcept. Ik ben daarom aan de slag gegaan om mijn concept aan te passen zodat deze wel past bij de opdrachtomschrijving. Hiervoor ben ik vooral gaan brainstormen. Uiteindelijk kwam ik op het idee om de punten die de fietser heeft verzameld te gebruiken om aan te geven welk goede doel hij daarmee wil ondersteunen. Na een aantal punten te hebben geïnvesteerd, krijgt de fietser een beloning in de vorm van een coupon of voucher. 
 
+## Donderdag
+Vandaag ben ik weer verder gegaan met mijn nieuwe concept. Uiteindelijk nam ik de kaart met punt schermen van mijn vorige concept hierboven, en paste de detailpagina's aan. 
+[![image.png](https://i.postimg.cc/NFgB3cG0/image.png)](https://postimg.cc/CB6389qy)
+[![afbeelding.png](https://i.postimg.cc/BvYzSfC6/afbeelding.png)](https://postimg.cc/McB554N2)
+[![afbeelding.png](https://i.postimg.cc/hPW5PrV9/afbeelding.png)](https://postimg.cc/G9KQXv72)
+
+## Vrijdag
+Vrijdag hadden we de coachingsgesprekken. Hier kwamen we erachter dat er meer gefocust moest worden op een datavisualisatie. We moesten dus snel voor dinsdag ons concept wéér aanpassen om een datavisualisatie erin te verwerken. We spraken af dat we maandag vroeg, rond 9 uur, afspreken en die hele ochtend, middag en eventueel avond daaraan zouden werken. Aangezien we een beetje gedemotiveerd waren door de feedback, besloten we voor vandaag maar gewoon naar huis te gaan.
 
 ## Debriefing
 ### De opdrachtgever

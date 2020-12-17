@@ -4,15 +4,6 @@ Vandaag begonnen we vroeg met het herontwerpen. Ik ging eerst verder met het con
 [![afbeelding.png](https://i.postimg.cc/BvYzSfC6/afbeelding.png)](https://postimg.cc/McB554N2)
 [![afbeelding.png](https://i.postimg.cc/hPW5PrV9/afbeelding.png)](https://postimg.cc/G9KQXv72)
 
-Vervolgens, om meer focus te leggen op de datavisualisatie, maakte ik ook nog een simpele dashboard over puur de data. Hier maakte ik een kaart en gaf ik met kleurcode aan hoe druk het is op die weg. Dit wil ik doen door de coördinaten van verschillende ritten met elkaar te vergelijken. Als er een dubbele coördinaat tussenzit, zijn er meerdere fietsers. 
-
-Uiteindelijk zag dit er zo uit:
-## Maandag
-Vandaag begonnen we vroeg met het herontwerpen. Ik ging eerst verder met het concept waar ik donderdag ook al bezig mee was.
-[![image.png](https://i.postimg.cc/NFgB3cG0/image.png)](https://postimg.cc/CB6389qy)
-[![afbeelding.png](https://i.postimg.cc/BvYzSfC6/afbeelding.png)](https://postimg.cc/McB554N2)
-[![afbeelding.png](https://i.postimg.cc/hPW5PrV9/afbeelding.png)](https://postimg.cc/G9KQXv72)
-
 Vervolgens, om meer focus te leggen op de datavisualisatie, maakte ik ook nog een simpele dashboard over puur de data. Hier maakte ik een kaart en gaf ik met kleurcode aan hoe druk het is op die weg. Dit wil ik doen door de coördinaten van verschillende ritten met elkaar te vergelijken. Als er dubbele coördinaten tussenzitten, zijn er meerdere fietsers. 
 
 Uiteindelijk zag dit er zo uit:

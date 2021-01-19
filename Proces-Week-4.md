@@ -54,4 +54,14 @@ Nadat de filters van de stackedbarchart werkte, ging ik aan de slag met de filte
 [![image.png](https://i.postimg.cc/Hs0QcbHC/image.png)](https://postimg.cc/6y37F2yH)
 Ik koos ervoor om verschillende kleuren te gebruiken voor de nacht, overdag en de spits. Ik gebruikte de kleuren van ring ring (blauw, geel en rood).
 
-[![image.png](https://i.postimg.cc/5y1STygv/image.png)](https://postimg.cc/VrGtbY3L)
+## Donderdag
+Vandaag was de feedbackpagina aan de beurt. We hadden een nieuwe geojson ontvangen van de opdrachtgever waar wij feedback hadden gegeven. Deze geojson gebruik ik als content voor de feedbackpagina. Ik zette de geojson eerst online op een github gist. Vervolgens fetch ik de feedback, datum, tijdstip en afstand. Deze geef ik vervolgens weer in een lijst. 
+[![image.png](https://i.postimg.cc/Dw4ZtTZy/image.png)](https://postimg.cc/dhvwygrz)
+
+Daarnaast heb ik wat simpele datavisualisaties toegevoegd op de voor u pagina. Deze ziet er nu zo uit.
+[![image.png](https://i.postimg.cc/Jzj8N40J/image.png)](https://postimg.cc/PCf0hHmr)
+
+## Vrijdag
+Voor de feedbackpagina wilde ik ook filters toevoegen. Ik maakte een paar functies waardoor de feedback te filteren is op feedbackscore en dagsoort (weekend of doordeweeks). 
+[![Naamloos.png](https://i.postimg.cc/Pf8vgYRk/Naamloos.png)](https://postimg.cc/w3gBJyzW)
+

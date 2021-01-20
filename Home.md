@@ -1,1 +1,3 @@
 Welkom op de wiki van project datavisualisatie. In dit project kwamen visuele en tech studenten weer samen om samen 1 geheel te maken. Hier ziet vind u mijn proces en bevindingen van dit project. 
+
+In dit project creeër ik een dashboard voor de beleidsmakers van Ring Ring. Ring Ring is een bedrijf die een app heeft die geologische data opslaat. Deze data moesten wij vormgeven doormiddel van verschillende datavisualisaties voor de beleidsmakers van Ring Ring. Het is de bedoeling dat de beleidsmakers de data makkelijk kunnen bekijken en dat er nieuwe insights gemaakt kunnen worden met de data. 
